@@ -1,1 +1,1 @@
-_What questions do you have? Please [create a new issue](https://github.com/realtaonline/PubNote/issues/new)_
+_What questions do you have? Please [create a new issue here](https://github.com/realtaonline/PubNote/issues/new) or [ask a question here](https://github.com/realtaonline/PubNote/discussions/categories/q-a)._
