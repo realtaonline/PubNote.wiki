@@ -1,12 +1,3 @@
-There are four ways to invoke the \<PubNote> processes:
-
-![Animated preview](https://github.com/realtaonline/PubNote/raw/main/images/interfaces.gif)
-
-- illustrated DOS invocation: `u:\git\crane\PubNote\windows\PubNoteOutRender-de.bat PubMedOut-4.xml`  
-- illustrated shell invocation: `sh ~/u/git/crane/PubNote/shell/PubNoteOutRender-de.sh PubMedOut-4.xml`  
-
-To install \<PubNote> as a GitHub user, simply clone or fork the repository to a local repository on your system:
-
 `git clone https://github.com/realtaonline/PubNote.git`
 
 You can then invoke the tools directly from the appropriate `shell/` or `windows\` subdirectories, or use drag-and-drop as shown above. No build step is required, however, you do need Java 11 or higher installed in your environment.
@@ -17,4 +8,6 @@ If you are not a GitHub user, from the [latest release package](https://github.c
 - for the Mac environment use `curl` in Terminal to download the ZIP file (a browser download will prevent the Mac apps from executing):
   - ```curl -LO https://github.com/realtaonline/PubNote/releases/latest/download/PubNote-latest.zip```
 
+See the home page for the many various invocations that are available to use:
 
+[`https://github.com/realtaonline/PubNote?tab=readme-ov-file#readme-ov-file`](https://github.com/realtaonline/PubNote?tab=readme-ov-file#readme-ov-file)
