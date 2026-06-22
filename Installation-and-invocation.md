@@ -4,6 +4,11 @@ If you are a GitHub user, clone this repository ensuring that the submodules als
 git clone --recurse-submodules git@github.com:realtaonline/PubNote.git
 ```
 
+... and if you forget, you can recover with:
+```
+git submodule update --init --recursive 
+```
+
 You can then invoke the tools directly from the appropriate `shell/` or `windows\` subdirectories, or use drag-and-drop as shown above. No build step is required, however, you do need Java 11 or higher installed in your environment.
 
 
